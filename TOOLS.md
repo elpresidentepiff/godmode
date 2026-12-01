@@ -106,4 +106,19 @@ npx skills add anthropic-skills:marketing
 
 ---
 
-*Last updated: 2026-11-23*
+## 11. TfL JamCams — London public traffic information
+**Type:** Public road traffic information / official open data
+**Discovery:** https://www.tfljamcams.net/
+**Provider:** Transport for London — https://tfl.gov.uk/info-for/open-data-users/our-open-data
+**Cost:** Free open data, subject to TfL terms and API limits.
+**Coverage:** Greater London (not a UK-wide CCTV network); approximately 900 cameras in the provider's network, with availability varying.
+**Integration:** God's Eye View upstream already documents a TfL JamCam source. Reuse it rather than scraping the discovery website or building a duplicate feed.
+- Upstream sources and attribution: https://github.com/bilawalsidhu/gods-eye-view/blob/main/DATA_SOURCES.md
+- Upstream configuration reference: https://github.com/bilawalsidhu/gods-eye-view/blob/main/.env.example
+- Official API portal and terms: https://api-portal.tfl.gov.uk/ and https://tfl.gov.uk/info-for/open-data-users
+- Use for public traffic conditions and journey planning only. Preserve provider attribution and timestamps; distinguish delayed, stale and unavailable images from current conditions. No person or vehicle identification, cross-camera tracking, footage archiving or private camera access.
+**Status:** Source registered in GodMode documentation; upstream support verified from published documentation. GodMode runtime and deployment not yet verified.
+
+---
+
+*Last updated: 2026-12-01*
